@@ -1,4 +1,10 @@
 # H5 页面提供准入规则
+## 目录
+- 跨域资源共享（CORS）安全问题
+- 本地数据库注入（Web Sql Injection）
+- 本地存储风险（Local Storage and Session Storage）
+- js多线程（Web Worker）风险
+- Web Socket带来的嗅探风险
 ## 一、Ajax跨域资源共享（CORS）安全问题
 &nbsp; &nbsp;&nbsp;防御：不要对Access–Control-Allow-Origin使用 *
 ## 二、本地存储安全问题
